@@ -1,16 +1,5 @@
 import type { Request, Response, NextFunction, RequestHandler } from 'express';
 
-/* const asyncHandler = (fn) => {
-  return async (req, res, next) => {
-    try {
-      const result = await fn(req, res, next);
-      return result;
-    } catch (error) {
-      next(error);
-    }
-  };
-}; */
-
 type AsyncFunction = (
   req: Request,
   res: Response,

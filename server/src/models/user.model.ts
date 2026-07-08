@@ -1,6 +1,5 @@
 import mongoose, { Document, Schema } from 'mongoose';
 import { hashPassword, isPasswordMatched } from '@/utils/bcrypt.utils.js';
-import type { NextFunction } from 'express';
 
 interface IUser extends Document {
   name: string;
@@ -25,6 +24,7 @@ const userSchema = new Schema<IUser>({
     type: Boolean,
     default: false,
     select: false,
+    index: true,
   },
 });
 

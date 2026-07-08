@@ -16,11 +16,21 @@ const validateReq = (schema: ZodType<ValidationShape>): RequestHandler =>
       params: req.params,
     });
 
-    console.log(validatedData);
-
     if(validatedData.body) req.body = validatedData.body;
-    if(validatedData.query) req.query = validatedData.query;
-    if(validatedData.params) req.params = validatedData.params;
+
+    if (validatedData.query) {
+      Object.defineProperty(req, 'query', {
+        value: validatedData.query,
+        writable: true,
+      });
+    }
+
+    if (validatedData.params) {
+      Object.defineProperty(req, 'params', {
+        value: validatedData.params,
+        writable: true,
+      });
+    }
 
     next();
   });

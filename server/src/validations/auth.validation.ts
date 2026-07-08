@@ -1,18 +1,5 @@
 import { z } from 'zod';
 
-/* const Password = z
-  .string()
-  .refine((val) => val.length > 0, { error: "Password must not be empty", abort: true })
-  .refine((val) => val.length >= 8, { error: "Password must be at least 8 characters" })
-  .refine((val) => val.length <= 12, { error: "Password must be at most 12 characters" })
-  .refine((val) => /[a-z]/.test(val), { error: "Password must include at least 1 lowercase letter" })
-  .refine((val) => /[A-Z]/.test(val), { error: "Password must include at least 1 uppercase letter" })
-  .refine((val) => /[0-9]/.test(val), { error: "Password must include at least 1 number" })
-  .refine((val) => /[^A-Za-z0-9]/.test(val), {
-    error: "Password must include at least 1 special character",
-  });
-*/
-
 const throwRequiredError = (field: string) => (issue: any) =>
   issue.input === undefined ? `${field} is required` : undefined;
 
@@ -23,14 +10,11 @@ const passwordSchema = z
   .regex(/[a-z]/, 'Password must contain at least 1 lowercase letter')
   .regex(/[A-Z]/, 'Password must contain at least 1 uppercase letter')
   .regex(/[0-9]/, 'Password must contain at least 1 number')
-  .regex(
-    /[^a-zA-Z0-9]/,
-    'Password must contain at least 1 special character',
-  );
+  .regex(/[^a-zA-Z0-9]/, 'Password must contain at least 1 special character');
 
 const emailSchema = z.string({
   error: (issue) =>
-    issue.input === undefined ? "email is required" : "Invalid email address",
+    issue.input === undefined ? 'email is required' : 'Invalid email address',
 });
 
 const userNameSchema = z
@@ -55,4 +39,4 @@ const loginSchema = z.object({
   }),
 });
 
-export { signUpSchema, loginSchema };
+export { signUpSchema, loginSchema, throwRequiredError };

@@ -16,11 +16,16 @@ const options: StrategyOptions = {
 
 const strategy: VerifyCallback = async (payload, done) => {
   try {
-    const user = await userModel.findOne({
+    const user:any = await userModel.findOne({
       _id: payload.id,
       email: payload.email,
       isDeleted: false,
     }).lean();
+
+    user.id = user._id;
+    const excludedFields = ["__v", "_id"];
+    excludedFields.forEach((field) => delete user[field]);
+
     if (user) return done(null, user);
 
     return done(null, false);
