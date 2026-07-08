@@ -1,5 +1,6 @@
 import express, { type Express } from 'express';
 import morgan from 'morgan';
+import cors from 'cors';
 import {
   mainErrHandler,
   notFoundHandler,
@@ -12,6 +13,13 @@ import indexRouter from '@/routes/index.route.js';
 const app: Express = express();
 
 /* Middleware Stack */
+app.use(
+  cors({
+    origin: '*',
+    credentials: true
+  })
+)
+
 app.use(express.json());
 app.use(morgan('dev'));
 app.use(passport.initialize());
