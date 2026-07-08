@@ -82,8 +82,10 @@ function ApplicationList() {
   };
 
   useEffect(() => {
-    dispatch(getApplications());
-  }, [dispatch]);
+    if (applications.length === 0) {
+      dispatch(getApplications());
+    }
+  }, [dispatch, applications.length]);
 
   const handleStatusChange = async (id: string, newStatus: string) => {
     try {
@@ -108,14 +110,6 @@ function ApplicationList() {
       console.error('Failed to delete application', error);
     }
   };
-
-  if (loading && applications.length === 0) {
-    return (
-      <div className='p-8 text-center text-muted-foreground'>
-        Loading applications...
-      </div>
-    );
-  }
 
   return (
     <div className='space-y-4'>
@@ -146,7 +140,7 @@ function ApplicationList() {
                   key={app._id}
                   className={cn(
                     'transition-colors',
-                    // highlight if follow up is due
+                    // Apply amber highlight if follow up is due
                     due
                       ? 'bg-amber-500/5 border-l-4 border-l-amber-500'
                       : 'border-l-4 border-l-transparent',

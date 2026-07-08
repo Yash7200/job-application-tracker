@@ -36,7 +36,6 @@ export function LoginForm({
     },
     validationSchema: toFormikValidationSchema(loginSchema),
     onSubmit: (values) => {
-      console.log(values)
       dispatch(loginUser(values));
     }
   })
