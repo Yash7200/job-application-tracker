@@ -1,0 +1,1021 @@
+{
+  "info": {
+    "_postman_id": "0207c00f-bccf-4135-98e9-c38c76c1044a",
+    "name": "Job Application Tracker",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "32700917"
+  },
+  "item": [
+    {
+      "name": "Applications",
+      "item": [
+        {
+          "name": "Add Job Application",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{json_web_token_1edw}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"company\": \"Meta\",\r\n    \"role\": \"React Developer\",\r\n    \"location\": \"hybrid\",\r\n    \"status\": \"Applied\",\r\n    \"appliedDate\": \"2026-07-01\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/applications/",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "applications",
+                ""
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "Add Job Application",
+              "originalRequest": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n    \"company\": \"Meta\",\r\n    \"role\": \"React Developer\",\r\n    \"location\": \"hybrid\",\r\n    \"status\": \"Applied\",\r\n    \"appliedDate\": \"2026-07-01\"\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost:3000/api/applications/",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "3000",
+                  "path": [
+                    "api",
+                    "applications",
+                    ""
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Powered-By",
+                  "value": "Express"
+                },
+                {
+                  "key": "Access-Control-Allow-Origin",
+                  "value": "*"
+                },
+                {
+                  "key": "Access-Control-Allow-Credentials",
+                  "value": "true"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "389"
+                },
+                {
+                  "key": "ETag",
+                  "value": "W/\"185-JB9+xuzbAnRVzdx8OATZlp2Tr7g\""
+                },
+                {
+                  "key": "Date",
+                  "value": "Wed, 08 Jul 2026 11:36:04 GMT"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=5"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"message\": \"Job Application created successfully\",\n    \"status\": \"success\",\n    \"data\": {\n        \"application\": {\n            \"company\": \"Meta\",\n            \"role\": \"React Developer\",\n            \"location\": \"hybrid\",\n            \"status\": \"Applied\",\n            \"appliedDate\": \"2026-07-01T00:00:00.000Z\",\n            \"userId\": \"6a4d55ec04b69bf679913fe4\",\n            \"isDeleted\": false,\n            \"_id\": \"6a4e3624a557f9ddb9bb8d4a\",\n            \"createdAt\": \"2026-07-08T11:36:04.278Z\",\n            \"updatedAt\": \"2026-07-08T11:36:04.278Z\",\n            \"__v\": 0\n        }\n    }\n}"
+            }
+          ]
+        },
+        {
+          "name": "Delete Job Application",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{json_web_token_1edw}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "DELETE",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/applications/6a4e3624a557f9ddb9bb8d4a",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "applications",
+                "6a4e3624a557f9ddb9bb8d4a"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "Delete Job Application",
+              "originalRequest": {
+                "method": "DELETE",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost:3000/api/applications/6a4e3624a557f9ddb9bb8d4a",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "3000",
+                  "path": [
+                    "api",
+                    "applications",
+                    "6a4e3624a557f9ddb9bb8d4a"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Powered-By",
+                  "value": "Express"
+                },
+                {
+                  "key": "Access-Control-Allow-Origin",
+                  "value": "*"
+                },
+                {
+                  "key": "Access-Control-Allow-Credentials",
+                  "value": "true"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "69"
+                },
+                {
+                  "key": "ETag",
+                  "value": "W/\"45-I7dpZdfcLSkHewS+FO18Mg1rHpo\""
+                },
+                {
+                  "key": "Date",
+                  "value": "Wed, 08 Jul 2026 11:37:35 GMT"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=5"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"message\": \"Job Application deleted successfully\",\n    \"status\": \"success\"\n}"
+            }
+          ]
+        },
+        {
+          "name": "Update Job Application",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{auth_secret_1edw}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"role\": \"Full Stack Developer\",\r\n    \"location\": \"hybrid\", \r\n    \"status\": \"Applied\",\r\n    \"appliedDate\": \"2024-01-01\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/applications/6a4e3624a557f9ddb9bb8d4a",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "applications",
+                "6a4e3624a557f9ddb9bb8d4a"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "Update Job Application",
+              "originalRequest": {
+                "method": "PUT",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n    \"role\": \"Full Stack Developer\",\r\n    \"location\": \"hybrid\", \r\n    \"status\": \"Applied\",\r\n    \"appliedDate\": \"2024-01-01\"\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost:3000/api/applications/6a4e3624a557f9ddb9bb8d4a",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "3000",
+                  "path": [
+                    "api",
+                    "applications",
+                    "6a4e3624a557f9ddb9bb8d4a"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Powered-By",
+                  "value": "Express"
+                },
+                {
+                  "key": "Access-Control-Allow-Origin",
+                  "value": "*"
+                },
+                {
+                  "key": "Access-Control-Allow-Credentials",
+                  "value": "true"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "372"
+                },
+                {
+                  "key": "ETag",
+                  "value": "W/\"174-+R1umPtCzv4WZQzSOvWZKFXuvJ8\""
+                },
+                {
+                  "key": "Date",
+                  "value": "Wed, 08 Jul 2026 11:37:01 GMT"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=5"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"message\": \"Application updated successfully\",\n    \"status\": \"success\",\n    \"data\": {\n        \"application\": {\n            \"_id\": \"6a4e3624a557f9ddb9bb8d4a\",\n            \"company\": \"Meta\",\n            \"role\": \"Full Stack Developer\",\n            \"location\": \"hybrid\",\n            \"status\": \"Applied\",\n            \"appliedDate\": \"2024-01-01T00:00:00.000Z\",\n            \"userId\": \"6a4d55ec04b69bf679913fe4\",\n            \"createdAt\": \"2026-07-08T11:36:04.278Z\",\n            \"updatedAt\": \"2026-07-08T11:37:01.614Z\",\n            \"__v\": 0\n        }\n    }\n}"
+            }
+          ]
+        },
+        {
+          "name": "Get All Job Applications of logged in user",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{supabase_service_role_api_key_1edw}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/applications",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "applications"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "Get All Job Applications of logged in user",
+              "originalRequest": {
+                "method": "GET",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost:3000/api/applications",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "3000",
+                  "path": [
+                    "api",
+                    "applications"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Powered-By",
+                  "value": "Express"
+                },
+                {
+                  "key": "Access-Control-Allow-Origin",
+                  "value": "*"
+                },
+                {
+                  "key": "Access-Control-Allow-Credentials",
+                  "value": "true"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "2169"
+                },
+                {
+                  "key": "ETag",
+                  "value": "W/\"879-s09JiCUZP3K2ctuv0uShQnEw2zg\""
+                },
+                {
+                  "key": "Date",
+                  "value": "Wed, 08 Jul 2026 11:35:17 GMT"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=5"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"message\": \"Applications retrieved successfully\",\n    \"status\": \"success\",\n    \"data\": {\n        \"applications\": [\n            {\n                \"_id\": \"6a4dba23d64babc2aec340cb\",\n                \"company\": \"Meta\",\n                \"role\": \"React Native Developed\",\n                \"location\": \"hybrid\",\n                \"status\": \"Applied\",\n                \"appliedDate\": \"2026-07-07T00:00:00.000Z\",\n                \"userId\": \"6a4d55ec04b69bf679913fe4\",\n                \"createdAt\": \"2026-07-08T02:46:59.094Z\",\n                \"updatedAt\": \"2026-07-08T08:31:33.871Z\",\n                \"__v\": 0,\n                \"nextFollowUpDate\": \"2026-07-15T00:00:00.000Z\"\n            },\n            {\n                \"_id\": \"6a4dba1bd64babc2aec340ca\",\n                \"company\": \"Netflix\",\n                \"role\": \"UI/UX Designer\",\n                \"location\": \"onsite\",\n                \"status\": \"Closed\",\n                \"appliedDate\": \"2026-03-01T00:00:00.000Z\",\n                \"notes\": \"Position was put on hold by the company.\",\n                \"userId\": \"6a4d55ec04b69bf679913fe4\",\n                \"createdAt\": \"2026-07-08T02:46:51.542Z\",\n                \"updatedAt\": \"2026-07-08T08:23:29.043Z\",\n                \"__v\": 0\n            },\n            {\n                \"_id\": \"6a4dba07d64babc2aec340c8\",\n                \"company\": \"Microsoft\",\n                \"role\": \"Full Stack Developer\",\n                \"location\": \"hybrid\",\n                \"status\": \"Interview\",\n                \"appliedDate\": \"2026-05-15T00:00:00.000Z\",\n                \"nextFollowUpDate\": \"2026-07-10T00:00:00.000Z\",\n                \"salaryExpectation\": 150000,\n                \"notes\": \"Completed the technical assessment, waiting on final loop.\",\n                \"userId\": \"6a4d55ec04b69bf679913fe4\",\n                \"createdAt\": \"2026-07-08T02:46:31.767Z\",\n                \"updatedAt\": \"2026-07-08T02:46:31.767Z\",\n                \"__v\": 0\n            },\n            {\n                \"_id\": \"6a4dba01d64babc2aec340c7\",\n                \"company\": \"Amazon\",\n                \"role\": \"Backend Engineer\",\n                \"location\": \"onsite\",\n                \"status\": \"Screening\",\n                \"appliedDate\": \"2026-06-20T00:00:00.000Z\",\n                \"userId\": \"6a4d55ec04b69bf679913fe4\",\n                \"createdAt\": \"2026-07-08T02:46:25.210Z\",\n                \"updatedAt\": \"2026-07-08T02:46:25.210Z\",\n                \"__v\": 0\n            },\n            {\n                \"_id\": \"6a4db9f9d64babc2aec340c6\",\n                \"company\": \"Google\",\n                \"role\": \"Frontend Developer\",\n                \"location\": \"remote\",\n                \"status\": \"Applied\",\n                \"appliedDate\": \"2026-07-05T00:00:00.000Z\",\n                \"notes\": \"Applied via LinkedIn easy apply.\",\n                \"userId\": \"6a4d55ec04b69bf679913fe4\",\n                \"createdAt\": \"2026-07-08T02:46:17.258Z\",\n                \"updatedAt\": \"2026-07-08T02:46:17.258Z\",\n                \"__v\": 0\n            },\n            {\n                \"_id\": \"6a4daad0901d428aed689fc3\",\n                \"company\": \"Tesla\",\n                \"role\": \"Full Stack Developer\",\n                \"location\": \"remote\",\n                \"status\": \"Offer\",\n                \"appliedDate\": \"2026-06-15T00:00:00.000Z\",\n                \"userId\": \"6a4d55ec04b69bf679913fe4\",\n                \"createdAt\": \"2026-07-08T01:41:36.489Z\",\n                \"updatedAt\": \"2026-07-08T08:23:17.475Z\",\n                \"__v\": 0,\n                \"notes\": \"First round scheduled with engineering manager.\",\n                \"salaryExpectation\": 120000\n            }\n        ]\n    }\n}"
+            }
+          ]
+        },
+        {
+          "name": "Get Job Applications with params",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{supabase_service_role_api_key_1edw}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/applications?status=Applied&sort=appliedDate&order=asc",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "applications"
+              ],
+              "query": [
+                {
+                  "key": "status",
+                  "value": "Applied"
+                },
+                {
+                  "key": "sort",
+                  "value": "appliedDate"
+                },
+                {
+                  "key": "order",
+                  "value": "asc"
+                }
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "Get Job Applications with params",
+              "originalRequest": {
+                "method": "GET",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost:3000/api/applications?status=Applied&sort=appliedDate&order=asc",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "3000",
+                  "path": [
+                    "api",
+                    "applications"
+                  ],
+                  "query": [
+                    {
+                      "key": "status",
+                      "value": "Applied"
+                    },
+                    {
+                      "key": "sort",
+                      "value": "appliedDate"
+                    },
+                    {
+                      "key": "order",
+                      "value": "asc"
+                    }
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Powered-By",
+                  "value": "Express"
+                },
+                {
+                  "key": "Access-Control-Allow-Origin",
+                  "value": "*"
+                },
+                {
+                  "key": "Access-Control-Allow-Credentials",
+                  "value": "true"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "753"
+                },
+                {
+                  "key": "ETag",
+                  "value": "W/\"2f1-5IIB0KTEIn1AQ40zrdt0NY86dcg\""
+                },
+                {
+                  "key": "Date",
+                  "value": "Wed, 08 Jul 2026 11:33:52 GMT"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=5"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"message\": \"Applications retrieved successfully\",\n    \"status\": \"success\",\n    \"data\": {\n        \"applications\": [\n            {\n                \"_id\": \"6a4db9f9d64babc2aec340c6\",\n                \"company\": \"Google\",\n                \"role\": \"Frontend Developer\",\n                \"location\": \"remote\",\n                \"status\": \"Applied\",\n                \"appliedDate\": \"2026-07-05T00:00:00.000Z\",\n                \"notes\": \"Applied via LinkedIn easy apply.\",\n                \"userId\": \"6a4d55ec04b69bf679913fe4\",\n                \"createdAt\": \"2026-07-08T02:46:17.258Z\",\n                \"updatedAt\": \"2026-07-08T02:46:17.258Z\",\n                \"__v\": 0\n            },\n            {\n                \"_id\": \"6a4dba23d64babc2aec340cb\",\n                \"company\": \"Meta\",\n                \"role\": \"React Native Developed\",\n                \"location\": \"hybrid\",\n                \"status\": \"Applied\",\n                \"appliedDate\": \"2026-07-07T00:00:00.000Z\",\n                \"userId\": \"6a4d55ec04b69bf679913fe4\",\n                \"createdAt\": \"2026-07-08T02:46:59.094Z\",\n                \"updatedAt\": \"2026-07-08T08:31:33.871Z\",\n                \"__v\": 0,\n                \"nextFollowUpDate\": \"2026-07-15T00:00:00.000Z\"\n            }\n        ]\n    }\n}"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Auth",
+      "item": [
+        {
+          "name": "SignUp",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZhNGQ1NWVjMDRiNjliZjY3OTkxM2ZlNCIsIm5hbWUiOiJZYXNoIEdhbmRoaSIsImVtYWlsIjoieWFzaGdhbmRoaTcyMDBAZ21haWwuY29tIiwiaWF0IjoxNzgzNDcwOTUxLCJleHAiOjE3ODM0ODE3NTF9.R5SmC7IPMtPanSW79bQAB9WXQ_FKp1AE_3sBtgxsdx8",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"name\": \"jdcls\",\r\n    \"email\": \"yash.gandhi.7200@gmail.com\",\r\n    \"password\": \"Yash@123\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/auth/register",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "auth",
+                "register"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "User Profile",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{json_web_token_0ih6}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": ""
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/auth/me",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "auth",
+                "me"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "User Profile",
+              "originalRequest": {
+                "method": "GET",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": ""
+                },
+                "url": {
+                  "raw": "http://localhost:3000/api/auth/me",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "3000",
+                  "path": [
+                    "api",
+                    "auth",
+                    "me"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Powered-By",
+                  "value": "Express"
+                },
+                {
+                  "key": "Access-Control-Allow-Origin",
+                  "value": "*"
+                },
+                {
+                  "key": "Access-Control-Allow-Credentials",
+                  "value": "true"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "170"
+                },
+                {
+                  "key": "ETag",
+                  "value": "W/\"aa-iGabK9LDK3fnIQ76KV3da+rOVA0\""
+                },
+                {
+                  "key": "Date",
+                  "value": "Wed, 08 Jul 2026 11:38:27 GMT"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=5"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"message\": \"User profile retrieved successfully\",\n    \"status\": \"success\",\n    \"data\": {\n        \"user\": {\n            \"name\": \"jdcls\",\n            \"email\": \"yash.gandhi.7200@gmail.com\",\n            \"id\": \"6a4e33c8a557f9ddb9bb8d49\"\n        }\n    }\n}"
+            }
+          ]
+        },
+        {
+          "name": "Login",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZhNGQ1NWVjMDRiNjliZjY3OTkxM2ZlNCIsIm5hbWUiOiJZYXNoIEdhbmRoaSIsImVtYWlsIjoieWFzaGdhbmRoaTcyMDBAZ21haWwuY29tIiwiaWF0IjoxNzgzNDcwOTUxLCJleHAiOjE3ODM0ODE3NTF9.R5SmC7IPMtPanSW79bQAB9WXQ_FKp1AE_3sBtgxsdx8",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"email\": \"yashgandhi7200@gmail.com\",\r\n    \"password\": \"Yash@123\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/auth/login",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "auth",
+                "login"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Analytics",
+      "item": [
+        {
+          "name": "Application Stats",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{json_web_token_1edw}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    // \"company\": \"Meta\",\r\n    // \"role\": \"React Native Developer\",\r\n    // \"location\": \"hybrid\",\r\n    // \"status\": \"Applied\",\r\n    // \"appliedDate\": \"2026-07-01\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/applications/stats",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "applications",
+                "stats"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "Application Stats",
+              "originalRequest": {
+                "method": "GET",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n    // \"company\": \"Meta\",\r\n    // \"role\": \"React Native Developer\",\r\n    // \"location\": \"hybrid\",\r\n    // \"status\": \"Applied\",\r\n    // \"appliedDate\": \"2026-07-01\"\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost:3000/api/applications/stats",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "3000",
+                  "path": [
+                    "api",
+                    "applications",
+                    "stats"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "X-Powered-By",
+                  "value": "Express"
+                },
+                {
+                  "key": "Access-Control-Allow-Origin",
+                  "value": "*"
+                },
+                {
+                  "key": "Access-Control-Allow-Credentials",
+                  "value": "true"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "207"
+                },
+                {
+                  "key": "ETag",
+                  "value": "W/\"cf-QhHQLqgyIxMb5qO+Yzry4/octoM\""
+                },
+                {
+                  "key": "Date",
+                  "value": "Wed, 08 Jul 2026 11:38:04 GMT"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=5"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"message\": \"Application statistics retrieved successfully\",\n    \"status\": \"success\",\n    \"data\": {\n        \"totalApplications\": 6,\n        \"responseRate\": 66.7,\n        \"statusCounts\": {\n            \"Applied\": 2,\n            \"Screening\": 1,\n            \"Interview\": 1,\n            \"Offer\": 1,\n            \"Closed\": 1\n        }\n    }\n}"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "API Status",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            ""
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "API Status",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                ""
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "key": "Access-Control-Allow-Credentials",
+              "value": "true"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "55"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"37-x9w2I3tW2ddX/8KRctoQA/LVMYM\""
+            },
+            {
+              "key": "Date",
+              "value": "Wed, 08 Jul 2026 11:39:00 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"message\": \"APIs are up & running.\",\n    \"status\": \"success\"\n}"
+        }
+      ]
+    }
+  ],
+  "variable": [
+    {
+      "key": "json_web_token_0ih6",
+      "secret": true
+    },
+    {
+      "key": "supabase_service_role_api_key_1edw",
+      "secret": true
+    },
+    {
+      "key": "json_web_token_1edw",
+      "secret": true
+    },
+    {
+      "key": "auth_secret_1edw",
+      "secret": true
+    }
+  ]
+}
